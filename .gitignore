@@ -1,0 +1,23 @@
+# Local game data, save files and build output
+/assets/
+/addons/
+/ROMandOBBfileHere/
+/build*/
+/dist/
+/saves/
+/qa/
+*.nds
+*.obb
+*.sav
+*.identity
+*.ini
+*.bin
+*.exe
+*.dll
+*.pdb
+*.obj
+*.log
+*.zip
+__pycache__/
+*.py[cod]
+.vs/
